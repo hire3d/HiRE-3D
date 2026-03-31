@@ -1,0 +1,30 @@
+# 1. Base Math & Graph Processing
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.1
+networkx==3.4.2
+
+# 2. 3D & Point Cloud Operations
+open3d==0.19.0
+plyfile==1.1.2
+shapely==2.1.1
+pyquaternion==0.9.9
+
+# 3. Vision & Language (Multi-modal)
+transformers==4.53.3
+opencv-python==4.5.5.64
+Pillow==12.0.0
+
+# 4. Deep Learning Utilities
+einops==0.8.1
+yacs==0.1.8
+tqdm==4.65.2
+rich==14.2.0
+
+# 5. Evaluation Metrics (Crucial for ScanQA / SQA3D)
+pycocotools==2.0.10
+pycocoevalcap==1.2
+
+# 6. OpenMMLab Base (Note: mmcv is handled automatically by install.py)
+mmdet==3.3.0
+mmengine==0.10.7
