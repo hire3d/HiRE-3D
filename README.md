@@ -59,10 +59,10 @@ Please refer to [data preparation](docs/dataset.md) for instructions on download
 *(The citation details are temporarily removed for the double-blind review process. They will be updated upon acceptance.)*
 
 ```bibtex
-@inproceedings{anonymous2024hire3d,
+@inproceedings{anonymous2026hire3d,
   title={HiRE-3D: Hierarchical Relation-Enhanced 3D Question Answering via Mixture-of-Experts},
   author={Anonymous Authors},
-  booktitle={Under Review at ACM Multimedia (ACM MM)},
+  booktitle={Under Double-Blind Review},
   year={2026}
 }
 
