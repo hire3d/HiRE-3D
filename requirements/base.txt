@@ -1,0 +1,6 @@
+mmengine==0.10.7 
+numpy==1.26.4  
+opencv-python==4.5.5.64
+torch==2.2.0
+torchvision==0.17.0
+tqdm
