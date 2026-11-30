@@ -8,7 +8,7 @@ This repository provides the HiER-3D model, data preparation tools, and training
 
 ## Abstract
 
-Three-dimensional question answering (3DQA) requires grounding natural-language questions in point-cloud geometry and multi-view RGB-D observations. Key challenges include organizing complementary visual evidence across views and effectively integrating 2D appearance with 3D geometric information.
+Three-dimensional question answering (3DQA) requires grounding natural-language questions in 3D geometry and complementary multi-view visual evidence. Key challenges include organizing complementary visual evidence across views and effectively integrating 2D appearance with 3D geometric information.
 
 We present HiER-3D, a framework that combines hierarchical multi-view perception with sparse expert reasoning. Its Hierarchical View Encoder (HVE) captures visual information at three levels: intra-view features, relationships among neighboring camera views, and global view context. Question-guided fusion with visibility constraints then aggregates image features at 3D points with valid depth observations, while semantic–geometric sampling selects question-relevant points and preserves spatial coverage to construct compact scene tokens.
 
